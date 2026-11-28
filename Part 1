@@ -1,0 +1,27 @@
+let marks = [78, 45, 32, 90, 65];
+
+console.log("Original Marks:");
+marks.forEach(function(mark) {
+    console.log(mark);
+});
+
+let passed = marks.filter(function(mark) {
+    return mark >= 40;
+});
+
+let updatedMarks = marks.map(function(mark) {
+    return mark + 5;
+});
+
+function calculateAve() {
+    let total = marks.reduce(function(sum, mark) {
+        return sum + mark;
+    }, 0);
+
+    return total / marks.length;
+}
+
+console.log("original marks", marks.join(", "));
+console.log("passed students", passed.join(", "));
+console.log("updated marks", updatedMarks.join(", "));
+console.log("average marks", calculateAve());
